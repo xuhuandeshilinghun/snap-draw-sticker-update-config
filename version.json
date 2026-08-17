@@ -1,0 +1,33 @@
+{
+  "latest_ver": "1.3.0",
+  "publish_time": "2026-08-17",
+  "update_log": "1.修复XX模块崩溃；2.优化资源加载；3.移除旧插件",
+  "force_update": false,
+  "diff_blacklist": ["1.0.0", "1.1.0"],
+  "full_package": {
+    "url": "shturl.cc/mGuo6jR3edenl/snap-draw-sticker-update-config/releases/download/v1.3.0/MyApp-v1.3.0-full.zip",
+    "size": 12580000,
+    "md5": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "sha256": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "diff_package": {
+    "from_version": "1.2.0",
+    "to_version": "1.3.0",
+    "url": "shturl.cc/mGuo6jR3edenl/snap-draw-sticker-update-config/releases/download/v1.3.0/MyApp-v1.2.0-v1.3.0-diff.zip",
+    "size": 2300000,
+    "md5": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "sha256": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "delete_list": [
+      "old_plugin.dll",
+      "res/old_bg.png",
+      "config/legacy.ini"
+    ],
+    "modify_files": [
+      {"path": "main.exe", "sha256": "xxx"},
+      {"path": "lib/core.dll", "sha256": "xxx"}
+    ],
+    "add_files": [
+      {"path": "lib/new_logic.dll", "sha256": "xxx"}
+    ]
+  }
+}
