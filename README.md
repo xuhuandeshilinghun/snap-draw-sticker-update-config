@@ -1,0 +1,1 @@
+# snap-draw-sticker-update-config
