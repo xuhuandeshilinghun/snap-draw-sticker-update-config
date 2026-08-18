@@ -1,7 +1,7 @@
 {
   "latest_ver": "1.3.0",
   "publish_time": "2026-08-17",
-  "update_log": "1.修复XX模块崩溃；2.优化资源加载；3.移除旧插件",
+  "update_log": "1.测试github",
   "force_update": false,
   "diff_blacklist": ["1.0.0", "1.1.0"],
   "full_package": {
